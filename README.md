@@ -20,15 +20,15 @@ My IT portfolio demonstrates both technical administration and the practical tro
 
 ---
 
-## 🛡️ Cybersecurity Portfolio
+## 🛡️ Cyber Security Portfolio
 
 Defensive security projects covering:
 
 **Security Operations • SIEM • Vulnerability Management • Threat Hunting • Log Analysis • Incident Investigation**
 
-My cybersecurity portfolio contains hands-on projects focused on identifying, investigating and responding to security threats.
+My cyber security portfolio contains hands-on projects focused on identifying, investigating and responding to security threats.
 
-### ➜ [View my Cybersecurity Portfolio](https://github.com/kieran1234n)
+### ➜ [View my Cyber Security Portfolio](https://github.com/kieran1234n)
 
 ---
 
