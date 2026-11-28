@@ -1,6 +1,6 @@
 # Hi, I'm Kieran 👋
 
-I'm an **IT Support Engineer** with a growing specialism in **cybersecurity**, particularly defensive security and Blue Team operations.
+I'm an **IT Support Engineer** with a growing specialism in **cyber security**, particularly defensive security and Blue Team operations.
 
 My experience spans Microsoft 365, Entra ID, Intune, Active Directory, Windows, networking and endpoint support, alongside hands-on cybersecurity work involving vulnerability management, security monitoring, SIEM, threat hunting and incident investigation.
 
