@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi, I'm Kieran 👋
 
-<!--
-**kierannutt123/kierannutt123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an **IT Support Engineer** with a growing specialism in **cybersecurity**, particularly defensive security and Blue Team operations.
 
-Here are some ideas to get you started:
+My experience spans Microsoft 365, Entra ID, Intune, Active Directory, Windows, networking and endpoint support, alongside hands-on cybersecurity work involving vulnerability management, security monitoring, SIEM, threat hunting and incident investigation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy understanding how systems work, solving technical problems and applying security principles to everyday IT environments.
+
+---
+
+## 🖥️ IT Support Portfolio
+
+Practical projects, technical documentation and hands-on work covering:
+
+**Microsoft 365 • Entra ID • Intune • Active Directory • Windows • Networking • Troubleshooting**
+
+My IT portfolio demonstrates both technical administration and the practical troubleshooting skills involved in supporting users, devices and Microsoft environments.
+
+### ➜ [View my IT Support Portfolio](https://github.com/kierannutt123/IT_Support_Portfolio)
+
+---
+
+## 🛡️ Cybersecurity Portfolio
+
+Defensive security projects covering:
+
+**Security Operations • SIEM • Vulnerability Management • Threat Hunting • Log Analysis • Incident Investigation**
+
+My cybersecurity portfolio contains hands-on projects focused on identifying, investigating and responding to security threats.
+
+### ➜ [View my Cybersecurity Portfolio](https://github.com/kieran1234n)
+
+---
+
+## 🎓 Certifications & Development
+
+- **CompTIA Security+**
+- **CompTIA Network+**
+- **CompTIA A+ Core 1**
+- **Blue Team Level 1 (BTL1)** – In Progress
+- **Microsoft MD-102: Endpoint Administrator** – In Progress
+
+---
+
+## 🔧 Technologies
+
+**Microsoft:** Microsoft 365 • Entra ID • Intune • Active Directory • Defender for Endpoint • Sentinel
+
+**Security:** KQL • Vulnerability Management • SIEM • Threat Hunting • Incident Investigation
+
+**Systems & Networking:** Windows 10/11 • Windows Server • Linux • TCP/IP • DNS • DHCP
+
+**Scripting & Querying:** PowerShell • KQL
+
+---
+
+## 📫 Contact
+
+**Email:** kierannutt@gmail.com
